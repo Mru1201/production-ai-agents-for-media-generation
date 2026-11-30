@@ -1,0 +1,109 @@
+{
+  "working_post_url": "https://port8000-s7f4g779ekqdq58.tunnel.applications.eu-north1.nebius.cloud/v1/images/generations",
+  "warmup": {
+    "tag": "warmup",
+    "seed": 42,
+    "status_code": 200,
+    "latency_sec": 4.3969,
+    "image_saved": null,
+    "decoded": false
+  },
+  "runs": [
+    {
+      "tag": "asset_01",
+      "seed": 101,
+      "status_code": 200,
+      "latency_sec": 4.1133,
+      "image_saved": "hw1_stackchan_outputs/stackchan_01.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_02",
+      "seed": 102,
+      "status_code": 200,
+      "latency_sec": 5.9044,
+      "image_saved": "hw1_stackchan_outputs/stackchan_02.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_03",
+      "seed": 103,
+      "status_code": 200,
+      "latency_sec": 4.0041,
+      "image_saved": "hw1_stackchan_outputs/stackchan_03.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_04",
+      "seed": 104,
+      "status_code": 200,
+      "latency_sec": 5.5473,
+      "image_saved": "hw1_stackchan_outputs/stackchan_04.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_05",
+      "seed": 105,
+      "status_code": 200,
+      "latency_sec": 5.4484,
+      "image_saved": "hw1_stackchan_outputs/stackchan_05.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_06",
+      "seed": 106,
+      "status_code": 200,
+      "latency_sec": 5.1199,
+      "image_saved": "hw1_stackchan_outputs/stackchan_06.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_07",
+      "seed": 107,
+      "status_code": 200,
+      "latency_sec": 6.606,
+      "image_saved": "hw1_stackchan_outputs/stackchan_07.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_08",
+      "seed": 108,
+      "status_code": 200,
+      "latency_sec": 6.2615,
+      "image_saved": "hw1_stackchan_outputs/stackchan_08.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_09",
+      "seed": 109,
+      "status_code": 200,
+      "latency_sec": 6.842,
+      "image_saved": "hw1_stackchan_outputs/stackchan_09.png",
+      "decoded": true
+    },
+    {
+      "tag": "asset_10",
+      "seed": 110,
+      "status_code": 200,
+      "latency_sec": 4.9743,
+      "image_saved": "hw1_stackchan_outputs/stackchan_10.png",
+      "decoded": true
+    }
+  ],
+  "successful_count": 10,
+  "latencies_sec": [
+    4.1133,
+    5.9044,
+    4.0041,
+    5.5473,
+    5.4484,
+    5.1199,
+    6.606,
+    6.2615,
+    6.842,
+    4.9743
+  ],
+  "median_sec": 5.4978,
+  "mean_sec": 5.4821,
+  "total_gen_sec": 54.8212
+}
