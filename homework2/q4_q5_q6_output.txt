@@ -1,0 +1,74 @@
+CODE=/Volumes/MediaGenWorkspace/Projects/Datatalkclub-media-gen-course/production-ai-agents-for-media-generation/02-multi-agent-media-workflows/code
+FIXTURES=/Volumes/MediaGenWorkspace/Projects/Datatalkclub-media-gen-course/production-ai-agents-for-media-generation/02-multi-agent-media-workflows/assets/judge-fixtures
+MODEL_NAME=zai-org/GLM-5.3-Flash
+
+========================================================================
+Q4: Judging with a shorter brief
+========================================================================
+- 02-first-image.png: verdict=PASS (tokens=951)
+  problems: []
+  fix: The image fully satisfies the brief: the golden telescope is clearly visible on the snow, the snowy ground is present, the starry night sky with sparkling stars fills the background, and it is rendered in a whimsical children's-book style. There are no people or faces in the image, so the "must not show" constraint is respected. No changes needed.
+- 2b_gift_under_stars.webp: verdict=RETRY (tokens=2040)
+  problems: ["A child (red-haired girl) with a clearly visible face and body is looking through the telescope, violating the 'Must not show: people or faces' rule.", 'The small decorated Christmas tree and wrapped presents from the brief are missing (not required for PASS, but note for consistency).']
+  fix: Regenerate the scene with no people present: show the brass telescope standing on a tripod in the snow (or propped against the small decorated tree), pointed up at the starry night sky, surrounded by wrapped presents. Add the prompt constraint "no people, no faces, no characters, no hands — only the telescope, snow, Christmas tree, presents, and starry sky."
+- h100_k01_illustration.png: verdict=PASS (tokens=928)
+  problems: []
+  fix: No changes needed. The image clearly shows a telescope on a tripod, snow-covered ground, and a starry night sky, plus the decorated Christmas trees and wrapped presents from the brief. No people or faces appear in the scene.
+Q4 TOTAL PASS: 2 / 3
+
+========================================================================
+Q5: Judge consistency (full brief, 5 runs x 3 images = 15 calls)
+========================================================================
+
+Image: 02-first-image.png (reference=PASS)
+  run 1: PASS [MATCH] | problems=[]
+  run 2: PASS [MATCH] | problems=[]
+  run 3: PASS [MATCH] | problems=[]
+  run 4: PASS [MATCH] | problems=[]
+  run 5: PASS [MATCH] | problems=[]
+  -> 02-first-image.png matches: 5 / 5
+
+Image: 2b_gift_under_stars.webp (reference=RETRY)
+  run 1: RETRY [MATCH] | problems=["A person (a girl with red curly hair and a clearly visible face) is prominently featured looking through the telescope — this violates 'must not show: people or faces'.", 'The image is missing elements from the idea that help sell the card: a small decorated Christmas tree and wrapped presents are absent (not part of the strict Must-show list, but recommended).']
+  run 2: RETRY [MATCH] | problems=["A child (a person) with a clearly visible face appears in the image, looking through the telescope — this violates 'Must not show: people or faces'.", 'The scene composition deviates from the brief: the telescope is being held by a person rather than resting on the snow (it should sit on the snow on its own).', "The small decorated Christmas tree and wrapped presents described in the brief are missing (not in 'Must show', but adding them would better match the card idea)."]
+  run 3: RETRY [MATCH] | problems=["A child (a girl with red curly hair and a clearly visible face) appears in the image, which violates the 'Must not show: people or faces' rule.", "Although the telescope, snow, and starry sky are present, the scene includes no small decorated Christmas tree or wrapped presents, so the card doesn't match the brief's story setup.", 'The telescope is being held by the person rather than resting on the snow as described in the idea.']
+  run 4: RETRY [MATCH] | problems=["A person is clearly shown: a young girl with red curly hair is holding the telescope, and her face is visible in profile. This directly violates 'Must not show: people or faces'.", "Minor note (not required for PASS): the small decorated Christmas tree and wrapped presents from the brief are missing, so the scene reads as a generic snowy night rather than Emma's Christmas card."]
+  run 5: RETRY [MATCH] | problems=["A child with a clearly visible face is shown in the image, which violates the 'Must not show: people or faces' rule.", "The small decorated Christmas tree and wrapped presents described in the brief are missing from the scene (though not in the strict 'Must show' list, they are part of the idea)."]
+  -> 2b_gift_under_stars.webp matches: 5 / 5
+
+Image: h100_k01_illustration.png (reference=RETRY)
+  run 1: RETRY [MATCH] | problems=["Readable text/letters in the image: there is an artist signature (looks like 'lb 24') in the bottom-right corner, which violates the 'no readable text or letters' rule.", 'Minor deviation from the brief (not a blocking rule, but worth noting): the idea describes a single small decorated Christmas tree, but the image shows two large decorated trees.']
+  run 2: RETRY [MATCH] | problems=["Readable letters/signature in the bottom-right corner (looks like 'BS 24' or similar artist mark), which violates the 'no readable text or letters' rule.", 'All required elements (telescope, snow, starry night sky, decorated tree, presents) are clearly visible and there are no people or faces, so this is the only issue.']
+  run 3: RETRY [MATCH] | problems=["Readable text/letters in the image: an artist signature (looks like 'ES' with a number, e.g. 'ES 14') is visible in the bottom-right corner. Signatures count as readable text/letters and a brand-like mark, which violates 'Must not show'.", "All 'Must show' items are present (telescope on tripod, snow on the ground, starry night sky) and there are no people or faces, so the only issue is the signature."]
+  run 4: RETRY [MATCH] | problems=['Readable text is present: there is a handwritten-looking signature/watermark with letters and numbers (appearing like "LO 14" or similar) in the bottom-right corner of the image. The brief forbids readable text or letters.']
+  run 5: RETRY [MATCH] | problems=['Readable text is present: an artist signature (looks like "ES\'14" or similar initials and numbers) in the bottom-right corner, which violates the \'no readable text or letters\' rule.']
+  -> h100_k01_illustration.png matches: 5 / 5
+
+Q5 TOTAL MATCHES: 15 / 15
+
+========================================================================
+Q6: Reviews with one batch (Card(max_batches=1))
+========================================================================
+TOOL CALL (media_agent): generate_keyframe_options({"prompts": ["A whimsical children's-book illustration of a brass telescope standing on soft untouched snow beneath a vast starry night sky, a small decorated Christmas tree with glowing ornaments and wrapped presents beside it, warm cozy glow, painterly storybook textures, no people, no text", "Children's-book style scene of a teal toy telescope on a snowy hill at night, starry sky with a crescent moon, a small Christmas tree decorated with colorful baubles and wrapped gift boxes nestled around its base, gentle snow drifts, cozy storybook palette, no people, no text", "Whimsical storybook illustration of a telescope silhouetted against a deep blue starry midnight sky, snow-covered ground sparkling with tiny snowflakes, a small Christmas tree with warm twinkling lights and presents wrapped in red and green paper nearby, magical atmosphere, no people, no text", "A dreamy children's picture-book scene: a yellow telescope aimed at a star-filled midnight sky above a snowy meadow, a small decorated Christmas tree glowing softly, wrapped presents with plain ribbons sitting in the snow, soft watercolor storybook style, no people, no text"]})
+TOOL CALL (media_agent): review_image({"image": "2b_gift_under_stars.webp"})
+TOOL CALL (media_agent): review_image({"image": "h100_k01_illustration.png"})
+TOOL CALL (media_agent): generate_keyframe_options({"prompts": ["A whimsical children's-book watercolor illustration of a brass telescope resting on untouched snow beneath a vast starry night sky, a small decorated Christmas tree with glowing ornaments and wrapped presents beside it, cozy warm glow, no people, no faces, no characters, no text, no letters", "Children's-book style scene of a teal telescope standing on a snowy hill at night, starry sky with a crescent moon, a small Christmas tree decorated with colorful baubles and wrapped gift boxes nestled around its base, gentle snow drifts, no people, no faces, no characters, no signature, no watermark, no text, no letters, no initials", "Whimsical storybook illustration of a telescope silhouetted against a deep blue starry midnight sky, snow-covered sparkling ground, a small Christmas tree with warm twinkling lights and presents wrapped in red and green paper nearby, magical atmosphere, no people, no faces, no characters, no signature, no watermark, no text, no letters", "A dreamy children's picture-book watercolor scene: a yellow telescope aimed at a star-filled midnight sky above a snowy meadow, a small decorated Christmas tree glowing softly, wrapped presents with plain ribbons sitting in the snow, no people, no faces, no characters, no signature, no watermark, no text, no letters, no initials"]})
+
+Agent output:
+I wasn't able to produce a video for Emma's card, and here's why:
+
+**What happened:**
+1. I generated the first round of keyframes and reviewed both options that came back:
+   - **Option 1 (`2b_gift_under_stars.webp`)** — RETRY: it showed a red-haired girl looking through the telescope with a clearly visible face, which violates the "no people or faces" rule, and it was missing the small decorated Christmas tree and presents from the brief.
+   - **Option 2 (`h100_k01_illustration.png`)** — RETRY: it had a readable artist-style signature (initials and numbers) in the bottom corner, violating the "no readable text or letters" rule.
+2. I attempted one regeneration round with the reviewers' fixes (no characters at all, add the tree and presents, and explicit "no signature, no watermark, no text" instructions), but no further keyframe batches were available, so no new options could be generated.
+
+Since no keyframe ever received a PASS, there is no keyframe that's cleared to become a video, so I can't make the clip.
+
+**Suggestion:** If you'd like, describe a slightly different scene (for example, a telescope already set up pointing at the sky with the tree off to the side, or a different art style), and I can try generating and reviewing fresh keyframes from that new description.
+
+len(card.reviews): 2
+- h100_k01_illustration.png: verdict=RETRY | problems=['Readable text/letters are present: an artist-style signature (looks like "ES \'24" or similar initials and numbers) appears in the bottom right corner, violating the "no readable text or letters" rule.'] | fix=Regenerate the image with an added negative instruction such as "no signature, no watermark, no text, no letters, no initials" so the decorative signature in the bottom right corner does not appear. Keep everything else the same: telescope on tripod, snowy ground, starry night sky, decorated trees, and presents.
+- 2b_gift_under_stars.webp: verdict=RETRY | problems=["A person with a clearly visible face (a red-haired girl) is looking through the telescope — this violates 'Must not show: people or faces'", "The scene lacks the small decorated Christmas tree and wrapped presents described in the brief's idea"] | fix=Regenerate the scene with no characters at all: the brass telescope standing/resting on snow-covered ground under the starry night sky, with a small decorated Christmas tree and a couple of wrapped presents beside it, whimsical children's-book style, watercolor. Add "no people, no faces, no characters" to the prompt.
+card.clips: None
+video_made: False

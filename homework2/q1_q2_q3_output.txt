@@ -1,0 +1,58 @@
+CODE=/Volumes/MediaGenWorkspace/Projects/Datatalkclub-media-gen-course/production-ai-agents-for-media-generation/02-multi-agent-media-workflows/code
+NEBIUS_API_KEY: SET
+BUCKET: SET
+KEYFRAME_SIZE=(832, 480)
+SANA_MODEL=Efficient-Large-Model/Sana_1600M_1024px_diffusers
+WORKER_IMAGE=docker.io/mnrozhkov/santa-worker:v0.1.0
+MAX_OPTIONS=4
+
+========================================================================
+Q1: Tool calls with an Endpoint
+========================================================================
+TOOL CALL (media_agent): start_endpoint({"model": "sana"})
+Created agent-sana-20261215-013545: aiendpoint-e00qn0vb6bnh5ad273
+TOOL CALL (media_agent): generate_image({"prompt": "Whimsical children's-book illustration, soft watercolor and gouache textures with gentle hand-painted brushstrokes: a shiny bright red bicycle standing upright on a lush green lawn on a sunny morning, a big cheerful yellow bow ribbon tied to the bicycle's handlebars, a wooden garden fence behind the bicycle with a bunch of colorful balloons (red, yellow, blue, orange) tied to it, warm golden morning sunlight, soft long shadows on the grass, dew on the grass blades, storybook charm, rounded friendly shapes, no people, no faces, no text, no logos, no letters"})
+TOOL CALL (media_agent): stop_endpoint({"model": "sana"})
+
+Q1 elapsed_s: 271.29
+Q1 output: The keyframe is ready:
+
+**out/quickstart/qwen_20261215-013928_r2m.png**
+
+It shows Leo's wished-for red bicycle with a big yellow bow on the handlebars, standing on a sunny green lawn with colorful balloons tied to a wooden fence behind it — all in a soft, whimsical children's-book watercolor style, with no people, text, or logos.
+Q1 tool_call_count: 3
+Q1 tool_calls: ['start_endpoint', 'generate_image', 'stop_endpoint']
+Q1 images: [('out/quickstart/qwen_20261215-013928_r2m.png', "Whimsical children's-book illustration, soft watercolor and gouache textures with gentle hand-painted brushstrokes: a shiny bright red bicycle standing upright on a lush green lawn on a sunny morning, a big cheerful yellow bow ribbon tied to the bicycle's handlebars, a wooden garden fence behind the bicycle with a bunch of colorful balloons (red, yellow, blue, orange) tied to it, warm golden morning sunlight, soft long shadows on the grass, dew on the grass blades, storybook charm, rounded friendly shapes, no people, no faces, no text, no logos, no letters")]
+Q1 agent_endpoints before delete: [('aiendpoint-e00qn0vb6bnh5ad273', 'agent-sana-20261215-013545')]
+deleting agent-sana-20261215-013545
+waiting: agent-sana-20261215-013545 STOPPED
+waiting: agent-sana-20261215-013545 DELETING
+no agent-... Endpoint left
+
+========================================================================
+Q2 & Q3: Images from a Job & Cost per image
+========================================================================
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration of a shiny red bicycle standing on a fresh green lawn in soft sunny morning light, a big festive bow tied on its handlebars, a white picket fence behind it with colorful balloons tied to the rails, dew on the grass, warm cheerful watercolor storybook style, no people, no faces, no text, no logos", "Wide storybook gouache painting: a bright red children's bicycle with an oversized ribbon bow on the handlebars, parked on a sunlit green lawn dotted with tiny flowers, a wooden fence behind with a bunch of balloons bobbing in the breeze, long soft morning shadows, whimsical picture-book style with painterly textures, no people, no text, no logos", "Low-angle whimsical children's-book illustration of a red bicycle with a huge satin bow on its handlebars, sparkling sunny morning light on dewy green grass, a picket fence in the background strung with pastel balloons, a few scattered confetti pieces on the lawn, dreamy pastel palette, no people, no faces, no text, no logos", "Charming hand-painted storybook scene: a red bicycle leaning against a garden fence on a lush green lawn at sunrise, a big polka-dot bow on the handlebars, colorful balloons tied to the fence swaying gently, butterflies fluttering overhead, soft golden morning glow, whimsical children's book art style, no people, no text, no logos", "Playful children's-book illustration of a red bicycle with a striped ribbon bow on its handlebars parked in the middle of a green lawn, sunny morning with fluffy clouds, wooden fence behind decorated with balloons and birthday streamers, vibrant cheerful colors, gentle storybook linework, no people, no faces, no text, no logos", "Whimsical watercolor storybook close-up of a red bicycle's handlebars with an enormous red-and-yellow bow, green lawn stretching behind in sunny morning light with soft sparkles, a white picket fence with colorful balloons tied to it softly blurred in the background, warm picture-book feel, no people, no faces, no text, no logos"]})
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration of a shiny red bicycle standing on a fresh green lawn in soft sunny morning light, a big festive bow tied on its handlebars, a white picket fence behind it with colorful balloons tied to the rails, dew on the grass, warm cheerful watercolor storybook style, no people, no faces, no text, no logos", "Wide storybook gouache painting: a bright red children's bicycle with an oversized ribbon bow on the handlebars, parked on a sunlit green lawn dotted with tiny flowers, a wooden fence behind with a bunch of balloons bobbing in the breeze, long soft morning shadows, whimsical picture-book style with painterly textures, no people, no text, no logos", "Low-angle whimsical children's-book illustration of a red bicycle with a huge satin bow on its handlebars, sparkling sunny morning light on dewy green grass, a picket fence in the background strung with pastel balloons, a few scattered confetti pieces on the lawn, dreamy pastel palette, no people, no faces, no text, no logos", "Charming hand-painted storybook scene: a red bicycle leaning against a garden fence on a lush green lawn at sunrise, a big polka-dot bow on the handlebars, colorful balloons tied to the fence swaying gently, butterflies fluttering overhead, soft golden morning glow, whimsical children's book art style, no people, no text, no logos"]})
+[Q3 metrics] job_id=aijob-e00srqsp4y7s6j5ft3, seconds=217.48, len(paths)=4, metrics={'kind': 'images', 'started_at': '2026-12-14T20:14:22.168247+00:00', 'finished_at': '2026-12-14T20:15:25.565092+00:00', 'load_s': 53.2, 'latency_s': [6.1, 0.6, 0.6, 0.6]}, job_cost=$0.1250, cost_per_image=$0.0313
+
+Q2 elapsed_s: 273.27
+Q2 output: ['out/jobs/images-20261215-014204/image-0.png', 'out/jobs/images-20261215-014204/image-1.png', 'out/jobs/images-20261215-014204/image-2.png', 'out/jobs/images-20261215-014204/image-3.png']
+Q2 tool_call_count: 2
+Q2 tool_calls: ['generate_keyframe_options', 'generate_keyframe_options']
+Q2 len(options): 4
+  - out/jobs/images-20261215-014204/image-0.png: Whimsical children's-book illustration of a shiny red bicycle standing on a fresh green lawn in soft sunny morning light, a big festive bow tied on its handlebars, a white picket fence behind it with colorful balloons tied to the rails, dew on the grass, warm cheerful watercolor storybook style, no people, no faces, no text, no logos
+  - out/jobs/images-20261215-014204/image-1.png: Wide storybook gouache painting: a bright red children's bicycle with an oversized ribbon bow on the handlebars, parked on a sunlit green lawn dotted with tiny flowers, a wooden fence behind with a bunch of balloons bobbing in the breeze, long soft morning shadows, whimsical picture-book style with painterly textures, no people, no text, no logos
+  - out/jobs/images-20261215-014204/image-2.png: Low-angle whimsical children's-book illustration of a red bicycle with a huge satin bow on its handlebars, sparkling sunny morning light on dewy green grass, a picket fence in the background strung with pastel balloons, a few scattered confetti pieces on the lawn, dreamy pastel palette, no people, no faces, no text, no logos
+  - out/jobs/images-20261215-014204/image-3.png: Charming hand-painted storybook scene: a red bicycle leaning against a garden fence on a lush green lawn at sunrise, a big polka-dot bow on the handlebars, colorful balloons tied to the fence swaying gently, butterflies fluttering overhead, soft golden morning glow, whimsical children's book art style, no people, no text, no logos
+
+========================================================================
+Q3 SUMMARY
+========================================================================
+job_id=aijob-e00srqsp4y7s6j5ft3 | seconds=217.48 | len(paths)=4 | job_cost=$0.1250 | cost_per_image=$0.0313
+
+========================================================================
+CLEANUP
+========================================================================
+no agent-... Endpoint left
+no unfinished Job
