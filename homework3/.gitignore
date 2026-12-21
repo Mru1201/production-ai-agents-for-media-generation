@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+data/shards/
+!out/
+out/*
+!out/summary.json
+!out/before-resume.json
+!out/after-resume.json
+!out/jobs_telemetry.json
+!out/judge_reviews.json

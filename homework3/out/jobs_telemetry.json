@@ -1,0 +1,2080 @@
+{
+  "run_id": "hw3-christmas-200",
+  "bucket": "mru1201-media-gen-hw2",
+  "prefix": "runs/03-batch-media-generation-at-scale/hw3-christmas-200",
+  "region": "eu-north1",
+  "platform": "gpu-h100-sxm",
+  "preset": "1gpu-16vcpu-200gb",
+  "spot_usd_per_hour": 0.85,
+  "judge_model": "google/gemma-3-27b-it",
+  "judge_usd_per_million": {
+    "input_per_m": 0.1,
+    "output_per_m": 0.3
+  },
+  "limits": {
+    "parallel": 8,
+    "budget_usd": 3.0,
+    "deadline_minutes": 45,
+    "min_acceptance": 0.4
+  },
+  "first_job_submitted_at": "2026-12-21T18:10:12.643686+00:00",
+  "stop_reason": null,
+  "shard01_interrupted": true,
+  "shard01_label": "shard-01",
+  "shard01_job_id": "aijob-e00gs77nta14hgwqz2",
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_ids": [],
+  "regenerated_count": 0,
+  "fingerprints_verified": true,
+  "max_observed_running": 8,
+  "peak_parallel_running_jobs": 8,
+  "peak_parallel_submitted_jobs": 8,
+  "total_gpu_usd": 0.886542,
+  "attempts": [
+    {
+      "label": "shard-01",
+      "shard_index": 1,
+      "kind": "initial_pause",
+      "job_id": "aijob-e00gs77nta14hgwqz2",
+      "assigned_ids": [
+        "k01",
+        "k02",
+        "k03",
+        "k04",
+        "k05",
+        "k06",
+        "k07",
+        "k08",
+        "k09",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17",
+        "k18",
+        "k19",
+        "k20",
+        "k21",
+        "k22",
+        "k23",
+        "k24",
+        "k25"
+      ],
+      "assigned_count": 25,
+      "is_pausing": true,
+      "submitted_at": "2026-12-21T18:10:22.051025+00:00",
+      "created_at": "2026-12-21T18:10:14.841586Z",
+      "started_at": "2026-12-21T18:13:48.602921696Z",
+      "finished_at": "2026-12-21T18:18:24.945116Z",
+      "state": "CANCELLED",
+      "elapsed_s": 490.104,
+      "gpu_usd": 0.115719,
+      "terminal_recorded": true,
+      "finish_time_basis": "operation:cancel job",
+      "observed_terminal_at": "2026-12-21T18:18:27.734885+00:00"
+    },
+    {
+      "label": "shard-02",
+      "shard_index": 2,
+      "kind": "initial",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "assigned_ids": [
+        "k26",
+        "k27",
+        "k28",
+        "k29",
+        "k30",
+        "k31",
+        "k32",
+        "k33",
+        "k34",
+        "k35",
+        "k36",
+        "k37",
+        "k38",
+        "k39",
+        "k40",
+        "k41",
+        "k42",
+        "k43",
+        "k44",
+        "k45",
+        "k46",
+        "k47",
+        "k48",
+        "k49",
+        "k50"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:10:36.219787+00:00",
+      "created_at": "2026-12-21T18:10:28.772256Z",
+      "started_at": "2026-12-21T18:14:03.883789684Z",
+      "finished_at": "2026-12-21T18:17:19.248601109Z",
+      "state": "COMPLETED",
+      "elapsed_s": 410.476,
+      "gpu_usd": 0.096918,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:18:36.978734+00:00"
+    },
+    {
+      "label": "shard-03",
+      "shard_index": 3,
+      "kind": "initial",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "assigned_ids": [
+        "k51",
+        "k52",
+        "k53",
+        "k54",
+        "k55",
+        "k56",
+        "k57",
+        "k58",
+        "k59",
+        "k60",
+        "k61",
+        "k62",
+        "k63",
+        "k64",
+        "k65",
+        "k66",
+        "k67",
+        "k68",
+        "k69",
+        "k70",
+        "k71",
+        "k72",
+        "k73",
+        "k74",
+        "k75"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:10:45.134755+00:00",
+      "created_at": "2026-12-21T18:10:38.576956Z",
+      "started_at": "2026-12-21T18:14:09.712500056Z",
+      "finished_at": "2026-12-21T18:17:25.671940360Z",
+      "state": "COMPLETED",
+      "elapsed_s": 407.095,
+      "gpu_usd": 0.09612,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:18:58.987083+00:00"
+    },
+    {
+      "label": "shard-04",
+      "shard_index": 4,
+      "kind": "initial",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "assigned_ids": [
+        "k76",
+        "k77",
+        "k78",
+        "k79",
+        "k80",
+        "k81",
+        "k82",
+        "k83",
+        "k84",
+        "k85",
+        "k86",
+        "k87",
+        "k88",
+        "k89",
+        "k90",
+        "k91",
+        "k92",
+        "k93",
+        "k94",
+        "k95",
+        "k96",
+        "k97",
+        "k98",
+        "k99",
+        "k100"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:10:53.769719+00:00",
+      "created_at": "2026-12-21T18:10:47.212901Z",
+      "started_at": "2026-12-21T18:14:19.788365939Z",
+      "finished_at": "2026-12-21T18:17:33.946561282Z",
+      "state": "COMPLETED",
+      "elapsed_s": 406.734,
+      "gpu_usd": 0.096034,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:19:23.066918+00:00"
+    },
+    {
+      "label": "shard-05",
+      "shard_index": 5,
+      "kind": "initial",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "assigned_ids": [
+        "k101",
+        "k102",
+        "k103",
+        "k104",
+        "k105",
+        "k106",
+        "k107",
+        "k108",
+        "k109",
+        "k110",
+        "k111",
+        "k112",
+        "k113",
+        "k114",
+        "k115",
+        "k116",
+        "k117",
+        "k118",
+        "k119",
+        "k120",
+        "k121",
+        "k122",
+        "k123",
+        "k124",
+        "k125"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:11:02.248272+00:00",
+      "created_at": "2026-12-21T18:10:55.598309Z",
+      "started_at": "2026-12-21T18:14:25.513358603Z",
+      "finished_at": "2026-12-21T18:17:40.899789999Z",
+      "state": "COMPLETED",
+      "elapsed_s": 405.301,
+      "gpu_usd": 0.095696,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:19:48.557363+00:00"
+    },
+    {
+      "label": "shard-06",
+      "shard_index": 6,
+      "kind": "initial",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "assigned_ids": [
+        "k126",
+        "k127",
+        "k128",
+        "k129",
+        "k130",
+        "k131",
+        "k132",
+        "k133",
+        "k134",
+        "k135",
+        "k136",
+        "k137",
+        "k138",
+        "k139",
+        "k140",
+        "k141",
+        "k142",
+        "k143",
+        "k144",
+        "k145",
+        "k146",
+        "k147",
+        "k148",
+        "k149",
+        "k150"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:11:10.710413+00:00",
+      "created_at": "2026-12-21T18:11:04.085551Z",
+      "started_at": "2026-12-21T18:14:37.268691816Z",
+      "finished_at": "2026-12-21T18:17:51.080044140Z",
+      "state": "COMPLETED",
+      "elapsed_s": 406.994,
+      "gpu_usd": 0.096096,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:20:28.473577+00:00"
+    },
+    {
+      "label": "shard-07",
+      "shard_index": 7,
+      "kind": "initial",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "assigned_ids": [
+        "k151",
+        "k152",
+        "k153",
+        "k154",
+        "k155",
+        "k156",
+        "k157",
+        "k158",
+        "k159",
+        "k160",
+        "k161",
+        "k162",
+        "k163",
+        "k164",
+        "k165",
+        "k166",
+        "k167",
+        "k168",
+        "k169",
+        "k170",
+        "k171",
+        "k172",
+        "k173",
+        "k174",
+        "k175"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:11:19.253581+00:00",
+      "created_at": "2026-12-21T18:11:12.598934Z",
+      "started_at": "2026-12-21T18:14:40.072266803Z",
+      "finished_at": "2026-12-21T18:17:56.877675053Z",
+      "state": "COMPLETED",
+      "elapsed_s": 404.279,
+      "gpu_usd": 0.095455,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:20:53.890715+00:00"
+    },
+    {
+      "label": "shard-08",
+      "shard_index": 8,
+      "kind": "initial",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "assigned_ids": [
+        "k176",
+        "k177",
+        "k178",
+        "k179",
+        "k180",
+        "k181",
+        "k182",
+        "k183",
+        "k184",
+        "k185",
+        "k186",
+        "k187",
+        "k188",
+        "k189",
+        "k190",
+        "k191",
+        "k192",
+        "k193",
+        "k194",
+        "k195",
+        "k196",
+        "k197",
+        "k198",
+        "k199",
+        "k200"
+      ],
+      "assigned_count": 25,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:11:27.682833+00:00",
+      "created_at": "2026-12-21T18:11:21.241572Z",
+      "started_at": "2026-12-21T18:15:01.045280434Z",
+      "finished_at": "2026-12-21T18:18:16.510290242Z",
+      "state": "COMPLETED",
+      "elapsed_s": 415.269,
+      "gpu_usd": 0.09805,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:21:16.419007+00:00"
+    },
+    {
+      "label": "shard-01-resume",
+      "shard_index": 1,
+      "kind": "resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "assigned_ids": [
+        "k06",
+        "k07",
+        "k08",
+        "k09",
+        "k10",
+        "k11",
+        "k12",
+        "k13",
+        "k14",
+        "k15",
+        "k16",
+        "k17",
+        "k18",
+        "k19",
+        "k20",
+        "k21",
+        "k22",
+        "k23",
+        "k24",
+        "k25"
+      ],
+      "assigned_count": 20,
+      "is_pausing": false,
+      "submitted_at": "2026-12-21T18:21:47.544104+00:00",
+      "created_at": "2026-12-21T18:21:40.628652Z",
+      "started_at": "2026-12-21T18:25:17.856163382Z",
+      "finished_at": "2026-12-21T18:28:29.140011673Z",
+      "state": "COMPLETED",
+      "elapsed_s": 408.511,
+      "gpu_usd": 0.096454,
+      "terminal_recorded": true,
+      "finish_time_basis": "status.finished_at",
+      "observed_terminal_at": "2026-12-21T18:28:43.399311+00:00"
+    }
+  ],
+  "order_sources": {
+    "k01": {
+      "label": "shard-01",
+      "job_id": "aijob-e00gs77nta14hgwqz2",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k01/illustration.png",
+      "sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+      "last_modified": "2026-12-21T18:16:43+00:00"
+    },
+    "k02": {
+      "label": "shard-01",
+      "job_id": "aijob-e00gs77nta14hgwqz2",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k02/illustration.png",
+      "sha256": "0c530c641f83b5ddd99a3b99576ebc90d588f6c5bcf33ccff47fefbcc94cb936",
+      "last_modified": "2026-12-21T18:16:43+00:00"
+    },
+    "k03": {
+      "label": "shard-01",
+      "job_id": "aijob-e00gs77nta14hgwqz2",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k03/illustration.png",
+      "sha256": "65abdf8ee5003f83d85d34221d9e10f910e9c01a1d96b8114f8056760a63d8c5",
+      "last_modified": "2026-12-21T18:16:44+00:00"
+    },
+    "k04": {
+      "label": "shard-01",
+      "job_id": "aijob-e00gs77nta14hgwqz2",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k04/illustration.png",
+      "sha256": "55e0a32e03f55aa1a5953a887f72b5fe10ae24501716e0909eab81a4e207455a",
+      "last_modified": "2026-12-21T18:16:45+00:00"
+    },
+    "k05": {
+      "label": "shard-01",
+      "job_id": "aijob-e00gs77nta14hgwqz2",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k05/illustration.png",
+      "sha256": "c85bf73b73c5baa7aeb50cf055898239ea94b7446c302da156956abc2bca0bfd",
+      "last_modified": "2026-12-21T18:16:46+00:00"
+    },
+    "k26": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k26/illustration.png",
+      "sha256": "dc628b01aac99cef923cd0871be094458c22f4dd443ea6a133e088bcb47524f7",
+      "last_modified": "2026-12-21T18:16:59+00:00"
+    },
+    "k27": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k27/illustration.png",
+      "sha256": "07896bc1e90353e4d0b02eaf571d9d7ae3a089cb4b649c06460d9fa78e03fda4",
+      "last_modified": "2026-12-21T18:17:00+00:00"
+    },
+    "k28": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k28/illustration.png",
+      "sha256": "9cbb9790be6813d5c07a246188fc9edceab46fe60f10e113a7706fbd5543eedd",
+      "last_modified": "2026-12-21T18:17:01+00:00"
+    },
+    "k29": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k29/illustration.png",
+      "sha256": "635d10a01dfe1f37ed854ef7de1506b9df786bac75ae190fd182cb4d586e16c4",
+      "last_modified": "2026-12-21T18:17:02+00:00"
+    },
+    "k30": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k30/illustration.png",
+      "sha256": "01131e73ecc485a4a9ea838715a324117ef907ad0ad25e537b7df55fd7e49447",
+      "last_modified": "2026-12-21T18:17:02+00:00"
+    },
+    "k31": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k31/illustration.png",
+      "sha256": "4fb1b0a66d516d10145ef2fe3442111b0ce453fc85ec75d9d231ec010b7990fc",
+      "last_modified": "2026-12-21T18:17:03+00:00"
+    },
+    "k32": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k32/illustration.png",
+      "sha256": "4c07bd09196ab1aa01ed7a1f1393e2f420f19ed8516fd366fc628f0836c52ffb",
+      "last_modified": "2026-12-21T18:17:04+00:00"
+    },
+    "k33": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k33/illustration.png",
+      "sha256": "1fc2457934ee6accd02b0c7c5f480ba60a0a0fa2f40fe1f18c295925c60e098c",
+      "last_modified": "2026-12-21T18:17:05+00:00"
+    },
+    "k34": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k34/illustration.png",
+      "sha256": "e0b9a603aa471890a51497d5859e3387823970ae3fa8cd33b149088773e663a0",
+      "last_modified": "2026-12-21T18:17:05+00:00"
+    },
+    "k35": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k35/illustration.png",
+      "sha256": "fb2ae2f7e062bcc31af65b1d0e93519635588df39219fe4a1ccc7f5cd25ead31",
+      "last_modified": "2026-12-21T18:17:06+00:00"
+    },
+    "k36": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k36/illustration.png",
+      "sha256": "821733b114ebabca613a544d60a4cf2fe959f29868652c242946125e683ddbe5",
+      "last_modified": "2026-12-21T18:17:07+00:00"
+    },
+    "k37": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k37/illustration.png",
+      "sha256": "66f09ddcdd9cf3ead12ce9f16e45090c963e9ea2e31716d7f7f05c3400d865af",
+      "last_modified": "2026-12-21T18:17:08+00:00"
+    },
+    "k38": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k38/illustration.png",
+      "sha256": "6d00242f5d963f805717f039fee3930f4535eec947fe1125b4a9644036c38694",
+      "last_modified": "2026-12-21T18:17:08+00:00"
+    },
+    "k39": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k39/illustration.png",
+      "sha256": "dc53d68360e8545a0654fb6ae0627876f85b27864e3207013e38ea6adf221787",
+      "last_modified": "2026-12-21T18:17:09+00:00"
+    },
+    "k40": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k40/illustration.png",
+      "sha256": "3d35aeeae9aebf2da9657416cc5bd865462a6f541fec64a46e86d8f1d9e3ef07",
+      "last_modified": "2026-12-21T18:17:10+00:00"
+    },
+    "k41": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k41/illustration.png",
+      "sha256": "ab6a6ef4d708841e305911be724ac64be4f1c49c12f13aa4c46a133e491641c3",
+      "last_modified": "2026-12-21T18:17:11+00:00"
+    },
+    "k42": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k42/illustration.png",
+      "sha256": "55be7559109814f14ed99b2563ca5d58b7a2fedc12075504ae661215538e51cc",
+      "last_modified": "2026-12-21T18:17:12+00:00"
+    },
+    "k43": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k43/illustration.png",
+      "sha256": "86d5c4cb235c998765d70069d6f3d72f8cd4c0ef0658ce7c5ac615242397ae7c",
+      "last_modified": "2026-12-21T18:17:12+00:00"
+    },
+    "k44": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k44/illustration.png",
+      "sha256": "b866e49c44cc0ac039e9859e641509bce59e7d4bf3cd38d7c3f1c3da6f750bd8",
+      "last_modified": "2026-12-21T18:17:13+00:00"
+    },
+    "k45": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k45/illustration.png",
+      "sha256": "7f211fa60ee6509af27d56a4bd74e4211f53996483ef8b39b2a6504ca83134c9",
+      "last_modified": "2026-12-21T18:17:14+00:00"
+    },
+    "k46": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k46/illustration.png",
+      "sha256": "ef70385988f976102d9acc2ed25c7a6aff74cbf6a1447367844c1d4bb36a0f14",
+      "last_modified": "2026-12-21T18:17:15+00:00"
+    },
+    "k47": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k47/illustration.png",
+      "sha256": "c6090cdb96ec73442e52b70d38e4ce1c41d02498275801157908869af4569b58",
+      "last_modified": "2026-12-21T18:17:15+00:00"
+    },
+    "k48": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k48/illustration.png",
+      "sha256": "70695f0ae12afb190d118646b85fa38827ad29f96aff32b71ff1296bf3a12fdf",
+      "last_modified": "2026-12-21T18:17:16+00:00"
+    },
+    "k49": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k49/illustration.png",
+      "sha256": "a7548fe42b2f8d8d99c80fc9a15908681c3f88feccbe4b774e030f810197a430",
+      "last_modified": "2026-12-21T18:17:17+00:00"
+    },
+    "k50": {
+      "label": "shard-02",
+      "job_id": "aijob-e00heh9zasg773nczg",
+      "shard_index": 2,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-02/cards/k50/illustration.png",
+      "sha256": "83ec8191aecba7c5279bd2b7e620fd5ec52c2d3e820971ce56336bee57841711",
+      "last_modified": "2026-12-21T18:17:18+00:00"
+    },
+    "k51": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k51/illustration.png",
+      "sha256": "2e83824448332a7fea8d279858fe9b76d247c082c22490764e81803f4792794c",
+      "last_modified": "2026-12-21T18:17:06+00:00"
+    },
+    "k52": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k52/illustration.png",
+      "sha256": "d24e533da160c58be9cc7264cde2552c6f5685fac4f48117a143285ae5b283be",
+      "last_modified": "2026-12-21T18:17:07+00:00"
+    },
+    "k53": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k53/illustration.png",
+      "sha256": "1a403f9e52b133ba7501dc452faeed5459d1babab699a5c08e59e2622a5fb057",
+      "last_modified": "2026-12-21T18:17:07+00:00"
+    },
+    "k54": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k54/illustration.png",
+      "sha256": "6e137dac4d372ab097cd0abdda0a7a2fff6eacf605cffede73768223770dc6a5",
+      "last_modified": "2026-12-21T18:17:08+00:00"
+    },
+    "k55": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k55/illustration.png",
+      "sha256": "dd7542543a458d4cdba3230486f59592930e4cefc47b84496795cf33e67c6160",
+      "last_modified": "2026-12-21T18:17:09+00:00"
+    },
+    "k56": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k56/illustration.png",
+      "sha256": "c04df652c2273252b1ee0fc8cfd70cbc413d9ce45cc13b104cb716b5092af520",
+      "last_modified": "2026-12-21T18:17:10+00:00"
+    },
+    "k57": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k57/illustration.png",
+      "sha256": "6bb3f9bb1ebbaf8902f5c9932033174931563ea447475d53821649f2b18c2528",
+      "last_modified": "2026-12-21T18:17:10+00:00"
+    },
+    "k58": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k58/illustration.png",
+      "sha256": "01d20208b645541d5e326a92b5198d0c020763c9589be0133b0a693d763df991",
+      "last_modified": "2026-12-21T18:17:11+00:00"
+    },
+    "k59": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k59/illustration.png",
+      "sha256": "7914f3e6ca70fe3d230526d022f596630b16dcc62cca97d8d99c983f11e1e25d",
+      "last_modified": "2026-12-21T18:17:12+00:00"
+    },
+    "k60": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k60/illustration.png",
+      "sha256": "6ad0b8be31f5dc6e0ccc6ba637d247fe28fd07925d1775e0150c6d8560687917",
+      "last_modified": "2026-12-21T18:17:13+00:00"
+    },
+    "k61": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k61/illustration.png",
+      "sha256": "aa5a7c91f53f109e97fa0c0a5bc1c18934cf05d14728f49baf17da8ddf00d800",
+      "last_modified": "2026-12-21T18:17:13+00:00"
+    },
+    "k62": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k62/illustration.png",
+      "sha256": "05f40503d83e950e4a4f2ba11353829597f66c9d3947d90081a5d7a1cdc1d8c3",
+      "last_modified": "2026-12-21T18:17:14+00:00"
+    },
+    "k63": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k63/illustration.png",
+      "sha256": "b6e287b00e551a31890aa4f6344eb5bc8f7efaadf8b486ec6ea795aa37f0b8f6",
+      "last_modified": "2026-12-21T18:17:15+00:00"
+    },
+    "k64": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k64/illustration.png",
+      "sha256": "cf5691088e8d1bfe33b53b31d24f03440fcbd4dceff53a9ba48f747e9fb001ae",
+      "last_modified": "2026-12-21T18:17:16+00:00"
+    },
+    "k65": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k65/illustration.png",
+      "sha256": "5839ee7f4a0fb4fcfb112ce4533d0188655184f4c0c113afbd17f767341b7d5d",
+      "last_modified": "2026-12-21T18:17:16+00:00"
+    },
+    "k66": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k66/illustration.png",
+      "sha256": "0398408cb19fc0d4cb9b128e7a48e6ab7477e655b288a71d1348333c746df981",
+      "last_modified": "2026-12-21T18:17:17+00:00"
+    },
+    "k67": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k67/illustration.png",
+      "sha256": "4102e47ea384e2b4bf15010cfa4306e4347dd6e3f9034e9164ad9afb720fa10f",
+      "last_modified": "2026-12-21T18:17:18+00:00"
+    },
+    "k68": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k68/illustration.png",
+      "sha256": "f64d4b490096c5e979f4db8e2b94b16b0bedcaa1b1c27378991ca27993df232b",
+      "last_modified": "2026-12-21T18:17:19+00:00"
+    },
+    "k69": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k69/illustration.png",
+      "sha256": "a21dc59753a3649d952938f573d95f546d331e8ba2678ed4c973cad0fb2c7af4",
+      "last_modified": "2026-12-21T18:17:20+00:00"
+    },
+    "k70": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k70/illustration.png",
+      "sha256": "d73898be6bb490386d67d31d2a999cf3b950278dbb190eba227afb6a9c1a4b83",
+      "last_modified": "2026-12-21T18:17:20+00:00"
+    },
+    "k71": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k71/illustration.png",
+      "sha256": "4426983a090e58fae20707ae94562dcfc57b7cf9b6a13b41819964ce97a0a776",
+      "last_modified": "2026-12-21T18:17:21+00:00"
+    },
+    "k72": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k72/illustration.png",
+      "sha256": "6b0df3528c1f7772e69dbce0c5c47dcd19e4985672c7321ddc847ffa509c28a6",
+      "last_modified": "2026-12-21T18:17:22+00:00"
+    },
+    "k73": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k73/illustration.png",
+      "sha256": "513faec0ac585e30adc560614bc848d4bb5e08ffa1da6bbfe0a7f933b7c81d65",
+      "last_modified": "2026-12-21T18:17:23+00:00"
+    },
+    "k74": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k74/illustration.png",
+      "sha256": "426c0eb31d94aba20190fb4c99464fdc440dadbacab5f100185265b737ba5532",
+      "last_modified": "2026-12-21T18:17:23+00:00"
+    },
+    "k75": {
+      "label": "shard-03",
+      "job_id": "aijob-e00jkfkfyja1dheqm5",
+      "shard_index": 3,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-03/cards/k75/illustration.png",
+      "sha256": "80a38ed71881e699cf71dd2c9ac4b5c0e26a3bad7b0c80ef5d54c8c92287ef33",
+      "last_modified": "2026-12-21T18:17:24+00:00"
+    },
+    "k100": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k100/illustration.png",
+      "sha256": "3fda9143095178f47c0a457e0553f1d05587eeed7669f4b1057d3a93b1b2d898",
+      "last_modified": "2026-12-21T18:17:32+00:00"
+    },
+    "k76": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k76/illustration.png",
+      "sha256": "671071845beb3b0b24240c2a956a7f73533ab55fc710b346cb1ddf8577afa88e",
+      "last_modified": "2026-12-21T18:17:14+00:00"
+    },
+    "k77": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k77/illustration.png",
+      "sha256": "9dac929a1b19a37860872841cb1249a20789da857c129ca4afa0ef217027a252",
+      "last_modified": "2026-12-21T18:17:14+00:00"
+    },
+    "k78": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k78/illustration.png",
+      "sha256": "43ea753fd387fe852750b3b2f69dc2ac59758d4899705145a2c243168c35880e",
+      "last_modified": "2026-12-21T18:17:15+00:00"
+    },
+    "k79": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k79/illustration.png",
+      "sha256": "f6892aafdf4b0b8bd42e41aa58a041a565b400d3ecd003082d96491c87918808",
+      "last_modified": "2026-12-21T18:17:16+00:00"
+    },
+    "k80": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k80/illustration.png",
+      "sha256": "e269b2f4dd55bd1bf7c0001499bbb10c444525e73737f3a4fbba477daad5ed5b",
+      "last_modified": "2026-12-21T18:17:17+00:00"
+    },
+    "k81": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k81/illustration.png",
+      "sha256": "9609302aa06e43b1c3eac46cf259b145e1c2dc93387646bbbacf4921246a2c4a",
+      "last_modified": "2026-12-21T18:17:18+00:00"
+    },
+    "k82": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k82/illustration.png",
+      "sha256": "f47d0cafb6cc240eb042ecf519bba81b48ce20c352994ebe6742d35637d2bdc5",
+      "last_modified": "2026-12-21T18:17:18+00:00"
+    },
+    "k83": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k83/illustration.png",
+      "sha256": "c04027a9bb36525118e6cc095579622f7280ad4a3f45b206fd388410d0ab55c3",
+      "last_modified": "2026-12-21T18:17:19+00:00"
+    },
+    "k84": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k84/illustration.png",
+      "sha256": "226302446ff9faef9c5796c45ab45765f51befda6f72c910e636f99f1e8da595",
+      "last_modified": "2026-12-21T18:17:20+00:00"
+    },
+    "k85": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k85/illustration.png",
+      "sha256": "56b6f1a0786d770facb786df95c5b7440a708d2b5dfbd5c10f7080d7b4b88a74",
+      "last_modified": "2026-12-21T18:17:21+00:00"
+    },
+    "k86": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k86/illustration.png",
+      "sha256": "5cddb7912564de5d2b62e7fe4fe05ff28626ed8c58493f3f8f003f9515c92de8",
+      "last_modified": "2026-12-21T18:17:21+00:00"
+    },
+    "k87": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k87/illustration.png",
+      "sha256": "d070ef22d7726c0204bea2852e9f79f2da90da505733e9cd43e38ee425d5b469",
+      "last_modified": "2026-12-21T18:17:22+00:00"
+    },
+    "k88": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k88/illustration.png",
+      "sha256": "048b7960ec7a7ebae781e9a7fc1c925861ce835bb423293f22b6ebdab7bb3ed3",
+      "last_modified": "2026-12-21T18:17:23+00:00"
+    },
+    "k89": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k89/illustration.png",
+      "sha256": "61c26f7d50f29ef0295cd424952046c5bbd2193597db552dee06d74049aa2bfd",
+      "last_modified": "2026-12-21T18:17:24+00:00"
+    },
+    "k90": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k90/illustration.png",
+      "sha256": "a8884fe9f9fe5152250eb32fd0c8104b74398d94b6bc0b188fba9e09e205d32d",
+      "last_modified": "2026-12-21T18:17:24+00:00"
+    },
+    "k91": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k91/illustration.png",
+      "sha256": "8a5d931dbeeffdd60b97a3294802ad33b2996a773e3ec19fde310ca2291c1a78",
+      "last_modified": "2026-12-21T18:17:25+00:00"
+    },
+    "k92": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k92/illustration.png",
+      "sha256": "0302f681deb28fec0ad17bd38c313c7f7f75ce89f57559259c990d88c503558e",
+      "last_modified": "2026-12-21T18:17:26+00:00"
+    },
+    "k93": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k93/illustration.png",
+      "sha256": "5cd8a615cb27729ea149f24f7d45d4202ad1971b0d67eefeeea8024e8973dea5",
+      "last_modified": "2026-12-21T18:17:27+00:00"
+    },
+    "k94": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k94/illustration.png",
+      "sha256": "73928e8c83d89898d839510a010f173df900774fc8db287938e0f7c65ac543c8",
+      "last_modified": "2026-12-21T18:17:27+00:00"
+    },
+    "k95": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k95/illustration.png",
+      "sha256": "15d5b9f70c31c4384b7cf56acccba2f42794bf771a679a2089b3d1ce3ff5fd7e",
+      "last_modified": "2026-12-21T18:17:28+00:00"
+    },
+    "k96": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k96/illustration.png",
+      "sha256": "adf7a3a35942e286ab598a3cd5408145bad86db3eeb3148738e80af84dfa05fe",
+      "last_modified": "2026-12-21T18:17:29+00:00"
+    },
+    "k97": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k97/illustration.png",
+      "sha256": "8d5a1e7b13062726ba4567f426f8fea4cb75bb211edf187ca82f26a3de8c20c4",
+      "last_modified": "2026-12-21T18:17:30+00:00"
+    },
+    "k98": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k98/illustration.png",
+      "sha256": "c911e01c1788f02e23035421b2482a1163f4a96ebb0eb1852b4829f016cadffc",
+      "last_modified": "2026-12-21T18:17:31+00:00"
+    },
+    "k99": {
+      "label": "shard-04",
+      "job_id": "aijob-e00gjz0ny8c3dvnf1x",
+      "shard_index": 4,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-04/cards/k99/illustration.png",
+      "sha256": "29f1be4286fbb850c53e7e7ee45b96ec185f7a0164360a8df11621ce2f4585fa",
+      "last_modified": "2026-12-21T18:17:32+00:00"
+    },
+    "k101": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k101/illustration.png",
+      "sha256": "6defde8e3e5594877c1d6c2752debaeb22d70c4ea5c6a73e2b4b60c8147d90a7",
+      "last_modified": "2026-12-21T18:17:21+00:00"
+    },
+    "k102": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k102/illustration.png",
+      "sha256": "5f99b252589f10781b39858634c962dee39f78e17a3732ed38c02be44eda8a27",
+      "last_modified": "2026-12-21T18:17:22+00:00"
+    },
+    "k103": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k103/illustration.png",
+      "sha256": "e4aabb08c5f1fb3a95df521e21da6b12dfffb68ad645ff03a21e24d8192c643c",
+      "last_modified": "2026-12-21T18:17:23+00:00"
+    },
+    "k104": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k104/illustration.png",
+      "sha256": "d8460e3c904d3371e1637de5296e70c7772ff7bf28c8306e031f4ba6cb964ad5",
+      "last_modified": "2026-12-21T18:17:23+00:00"
+    },
+    "k105": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k105/illustration.png",
+      "sha256": "f68d3f863a4dfa3b08b1842785b901b03600b890fcf3d71d012c2bc876932c74",
+      "last_modified": "2026-12-21T18:17:24+00:00"
+    },
+    "k106": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k106/illustration.png",
+      "sha256": "c6867f1c50363c17b713553a3c3e7de979808923dbcaed9b3377c961bf342ee7",
+      "last_modified": "2026-12-21T18:17:25+00:00"
+    },
+    "k107": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k107/illustration.png",
+      "sha256": "3d295f685d4c93c493112557b3e623b7f3676fc5fb0a045ebcabea2cfa0f90ed",
+      "last_modified": "2026-12-21T18:17:26+00:00"
+    },
+    "k108": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k108/illustration.png",
+      "sha256": "39d9bb0e860041402d7fc1ee7c8bcbf454678a6c7fd609ecc14a5f528c1f5178",
+      "last_modified": "2026-12-21T18:17:26+00:00"
+    },
+    "k109": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k109/illustration.png",
+      "sha256": "7d62a1d9f40a555fa841c7954d348e02a50610d5bbb2fce43971810face6e62b",
+      "last_modified": "2026-12-21T18:17:27+00:00"
+    },
+    "k110": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k110/illustration.png",
+      "sha256": "7aae2c9b3af59c7a4ad8be09c7e76a9db6f296c5ace1898a952e4fbf054e23a1",
+      "last_modified": "2026-12-21T18:17:28+00:00"
+    },
+    "k111": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k111/illustration.png",
+      "sha256": "6d8ad177ddd398e34a0688290d970583ce3fbc3cb93493e5b60dbde203d7f07d",
+      "last_modified": "2026-12-21T18:17:29+00:00"
+    },
+    "k112": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k112/illustration.png",
+      "sha256": "8ef948c770a9b9241a7ec6898ddd193bbacefe073c3f85aa0193ba0d2b17f32b",
+      "last_modified": "2026-12-21T18:17:29+00:00"
+    },
+    "k113": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k113/illustration.png",
+      "sha256": "a3778e4490f768e889f2b69e3ecfa7cf924419a34d0c0d834430d549622129fd",
+      "last_modified": "2026-12-21T18:17:30+00:00"
+    },
+    "k114": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k114/illustration.png",
+      "sha256": "6ad988eb242d97aaebe52bba1a4673fc28ba726707e2709514c1e63f8607ab27",
+      "last_modified": "2026-12-21T18:17:31+00:00"
+    },
+    "k115": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k115/illustration.png",
+      "sha256": "855c5566bc5b3d73d5d5102fbf7b8c716f929680e3fb5357f9a8ecebc4994bc1",
+      "last_modified": "2026-12-21T18:17:32+00:00"
+    },
+    "k116": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k116/illustration.png",
+      "sha256": "f26987dd79992d491dde6fd228be066d4e2a851027ae841aa52d879a9eaef8a2",
+      "last_modified": "2026-12-21T18:17:32+00:00"
+    },
+    "k117": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k117/illustration.png",
+      "sha256": "3f51fc5457014d4a14605a11145a81fcb5de3ba7721188de979a884bf1bca9db",
+      "last_modified": "2026-12-21T18:17:33+00:00"
+    },
+    "k118": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k118/illustration.png",
+      "sha256": "8eea417f421e9e3018a73263ad96d865db49d67073076c5244eeb67aa57abd4d",
+      "last_modified": "2026-12-21T18:17:34+00:00"
+    },
+    "k119": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k119/illustration.png",
+      "sha256": "d6273c5b526cba45f1b7a268d3b1e22b681df1498a7966d14bdbae97253428f9",
+      "last_modified": "2026-12-21T18:17:35+00:00"
+    },
+    "k120": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k120/illustration.png",
+      "sha256": "ef70385988f976102d9acc2ed25c7a6aff74cbf6a1447367844c1d4bb36a0f14",
+      "last_modified": "2026-12-21T18:17:36+00:00"
+    },
+    "k121": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k121/illustration.png",
+      "sha256": "c401e6e8ff646b6c74568928973f582b5166e086d7df0471fcddec18f1f16c1d",
+      "last_modified": "2026-12-21T18:17:36+00:00"
+    },
+    "k122": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k122/illustration.png",
+      "sha256": "600f95c17c68e872d588397f4b53eaf34d966d2b0bdf85af8dbda70682338075",
+      "last_modified": "2026-12-21T18:17:37+00:00"
+    },
+    "k123": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k123/illustration.png",
+      "sha256": "0f319775a4d55b800aa8efffcf9637e1bb9c94be0957797183c7ded744a71ba0",
+      "last_modified": "2026-12-21T18:17:38+00:00"
+    },
+    "k124": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k124/illustration.png",
+      "sha256": "5d67e317e90cc81946d91ee642920c6dd5cc03383fdb7daffefcfdce4fe7a527",
+      "last_modified": "2026-12-21T18:17:39+00:00"
+    },
+    "k125": {
+      "label": "shard-05",
+      "job_id": "aijob-e00pw2hb8e36y0jkvf",
+      "shard_index": 5,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-05/cards/k125/illustration.png",
+      "sha256": "62a5a8121d8f764411224f217b3859bf030a6e2ccd9699ed61ed55166f80e865",
+      "last_modified": "2026-12-21T18:17:39+00:00"
+    },
+    "k126": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k126/illustration.png",
+      "sha256": "3fa49bf585d01553ba8d11c665a94737de1d33af786ea6544f6977d75e5217ec",
+      "last_modified": "2026-12-21T18:17:31+00:00"
+    },
+    "k127": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k127/illustration.png",
+      "sha256": "2cc3baf05dd863a7dfb1e21972b9cbe09b3ac06e6d93686d2cd04f51c74f7147",
+      "last_modified": "2026-12-21T18:17:32+00:00"
+    },
+    "k128": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k128/illustration.png",
+      "sha256": "39cc2c8946a5e184b45cd7ae2e024a867f1d2415f555fc27b7f6f04e323d632f",
+      "last_modified": "2026-12-21T18:17:33+00:00"
+    },
+    "k129": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k129/illustration.png",
+      "sha256": "cdb7c3dcb1ee5a436b1c3d3073fb60abb0cd5e47646ff42823866401790b1d47",
+      "last_modified": "2026-12-21T18:17:33+00:00"
+    },
+    "k130": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k130/illustration.png",
+      "sha256": "8f6ea2c1d777f5009909d27820d5e3fd28e5a5f93cd4ccae9612a1006f107910",
+      "last_modified": "2026-12-21T18:17:34+00:00"
+    },
+    "k131": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k131/illustration.png",
+      "sha256": "72e359f8536bf03d82d134c9e8998ce53f5345c10f5027fc13d9a3595e58c49a",
+      "last_modified": "2026-12-21T18:17:35+00:00"
+    },
+    "k132": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k132/illustration.png",
+      "sha256": "1fdb1291c477753a75cc4d2e75cc1f94871c5548d9d4b64dd4f911ccd8a3de99",
+      "last_modified": "2026-12-21T18:17:36+00:00"
+    },
+    "k133": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k133/illustration.png",
+      "sha256": "d3c9d281a90402821e4dba4434c698b68f8d40cb58a6569d127c6f8cab410f18",
+      "last_modified": "2026-12-21T18:17:36+00:00"
+    },
+    "k134": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k134/illustration.png",
+      "sha256": "493c52ef0e0121a9fc5b08a95149aa4db9fba775e397aec3ac08ca4b5696a4b6",
+      "last_modified": "2026-12-21T18:17:37+00:00"
+    },
+    "k135": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k135/illustration.png",
+      "sha256": "bef8cc49551ba43afa2dea3f48b190ea8daa37ce1bc2b197f8f1a16501c58eb8",
+      "last_modified": "2026-12-21T18:17:38+00:00"
+    },
+    "k136": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k136/illustration.png",
+      "sha256": "be0610bf455415003ca5972a81328101209cdd22c51929eb693152ec3fad4ec9",
+      "last_modified": "2026-12-21T18:17:39+00:00"
+    },
+    "k137": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k137/illustration.png",
+      "sha256": "aea3863b83536a41f0011ee3372c60f1e198ee825f8669a68a49b369b996dc58",
+      "last_modified": "2026-12-21T18:17:40+00:00"
+    },
+    "k138": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k138/illustration.png",
+      "sha256": "39ffa367bc8f964c0077b617d8f71cdde8e9f776e4fe735cfd5ec5f78ba56a3b",
+      "last_modified": "2026-12-21T18:17:40+00:00"
+    },
+    "k139": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k139/illustration.png",
+      "sha256": "8122c88a4168c2e0e2ab6288c8df9787ad7a679c0c3ac5d36b785e4e5cf972fa",
+      "last_modified": "2026-12-21T18:17:41+00:00"
+    },
+    "k140": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k140/illustration.png",
+      "sha256": "c49e99b00f9caee39a9252630a6af95475698e1af5497fdd8d842d1f31a2aba6",
+      "last_modified": "2026-12-21T18:17:42+00:00"
+    },
+    "k141": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k141/illustration.png",
+      "sha256": "f12d9507357ede77a15fea306e0a73b282d96de9d96fff4ed051d391507b1496",
+      "last_modified": "2026-12-21T18:17:43+00:00"
+    },
+    "k142": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k142/illustration.png",
+      "sha256": "1bca63bfbbcbeff2d5044b0c259d369a6254e409ac8da71ba85b7a53fcb112ab",
+      "last_modified": "2026-12-21T18:17:43+00:00"
+    },
+    "k143": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k143/illustration.png",
+      "sha256": "665b72a30f2ad4edafeeb6ca8673084551f0bb4a22a84e3d617ae254023a2013",
+      "last_modified": "2026-12-21T18:17:44+00:00"
+    },
+    "k144": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k144/illustration.png",
+      "sha256": "f2e428e5187bc0d585537718bacf4e120a51cab965db0d02abc85a11fdfe29f1",
+      "last_modified": "2026-12-21T18:17:45+00:00"
+    },
+    "k145": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k145/illustration.png",
+      "sha256": "12caf7192df347cb25d9fe30dc1b85f59c49fef6f83c7c3dafcae011c3afc7a2",
+      "last_modified": "2026-12-21T18:17:46+00:00"
+    },
+    "k146": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k146/illustration.png",
+      "sha256": "b26c19a4cae4b7e4d83c1c106fad02e1aa723fa8d83eacd2fe9d75dc8b8cfb4d",
+      "last_modified": "2026-12-21T18:17:46+00:00"
+    },
+    "k147": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k147/illustration.png",
+      "sha256": "b348307e27dc75910d5bb68d3cd9a3ca32d766d6029f19b900a4fcf2c3e5d716",
+      "last_modified": "2026-12-21T18:17:47+00:00"
+    },
+    "k148": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k148/illustration.png",
+      "sha256": "e137ce9d2a07bae04249a76149da52ddb46295f9ed75d55d3f0ed0986c2dad1c",
+      "last_modified": "2026-12-21T18:17:48+00:00"
+    },
+    "k149": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k149/illustration.png",
+      "sha256": "93bead1a58847d7e649a93eb05b839a3a5388231c6730b93ea509f17d647924b",
+      "last_modified": "2026-12-21T18:17:49+00:00"
+    },
+    "k150": {
+      "label": "shard-06",
+      "job_id": "aijob-e00ge41h10m398j0dn",
+      "shard_index": 6,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-06/cards/k150/illustration.png",
+      "sha256": "a49951bcc526c06a7b6587965098bcd20a4ae9e7c3c0c00ce4ac54becf2f2a95",
+      "last_modified": "2026-12-21T18:17:49+00:00"
+    },
+    "k151": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k151/illustration.png",
+      "sha256": "430d72343a48ff5b3f02e0fc86f315c0e152dd3c2556980177a66af9314625e3",
+      "last_modified": "2026-12-21T18:17:37+00:00"
+    },
+    "k152": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k152/illustration.png",
+      "sha256": "7cbed91b89f190d285e0a8e2472616cd11c19208bebb62f301858f40e31ba1b8",
+      "last_modified": "2026-12-21T18:17:38+00:00"
+    },
+    "k153": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k153/illustration.png",
+      "sha256": "6a97e97f015acc494c66e06f82889794fb058e6f1913bbad3d4b1a22a2426de4",
+      "last_modified": "2026-12-21T18:17:39+00:00"
+    },
+    "k154": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k154/illustration.png",
+      "sha256": "ad39621cd3bccf743b6fca2af382f61b56ef3120b87975c01f1f28def51b01ee",
+      "last_modified": "2026-12-21T18:17:40+00:00"
+    },
+    "k155": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k155/illustration.png",
+      "sha256": "fab3ac73f61dc31f9d00ad6a9ed5565e25140ed16f9b3aed052ce04e6ae31db3",
+      "last_modified": "2026-12-21T18:17:40+00:00"
+    },
+    "k156": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k156/illustration.png",
+      "sha256": "cdf50b7992c7f6c258c4a3541349666100c2b4e59d761b4798ea1412da685a8d",
+      "last_modified": "2026-12-21T18:17:41+00:00"
+    },
+    "k157": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k157/illustration.png",
+      "sha256": "ad0e070e949e0e1dbf236ddef588393bea3dcac00f0229b72e0df25996b6dfc4",
+      "last_modified": "2026-12-21T18:17:42+00:00"
+    },
+    "k158": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k158/illustration.png",
+      "sha256": "eeaddd398962887b6f0321d062b1268a77e78be9c61897547f6292c643e5d49d",
+      "last_modified": "2026-12-21T18:17:43+00:00"
+    },
+    "k159": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k159/illustration.png",
+      "sha256": "56b6f1a0786d770facb786df95c5b7440a708d2b5dfbd5c10f7080d7b4b88a74",
+      "last_modified": "2026-12-21T18:17:43+00:00"
+    },
+    "k160": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k160/illustration.png",
+      "sha256": "afe73f24efc1359ec6d19042f3f97d022d04e492edbc3b4445f1819fc276919b",
+      "last_modified": "2026-12-21T18:17:44+00:00"
+    },
+    "k161": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k161/illustration.png",
+      "sha256": "376476143df33b49079a42335381eb0ebc0e25738aef1b689686b1b9e468475a",
+      "last_modified": "2026-12-21T18:17:45+00:00"
+    },
+    "k162": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k162/illustration.png",
+      "sha256": "b3d839537a9fe25cab6158f9045d56cb4cd1832a03fde86ad3e4a76f41daff79",
+      "last_modified": "2026-12-21T18:17:46+00:00"
+    },
+    "k163": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k163/illustration.png",
+      "sha256": "c6cce46ae1cbb527bb15129a150e2c5053b6297c2ac64e414c4ffc27a6e637f3",
+      "last_modified": "2026-12-21T18:17:46+00:00"
+    },
+    "k164": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k164/illustration.png",
+      "sha256": "631f84fd293394253b45b45149ab18cfe2f68f4f6138810ddc505d201d142925",
+      "last_modified": "2026-12-21T18:17:47+00:00"
+    },
+    "k165": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k165/illustration.png",
+      "sha256": "a88e0f72df375b122a72dc03ccd30c212b1ac972f58d427f05139550d33f6aea",
+      "last_modified": "2026-12-21T18:17:48+00:00"
+    },
+    "k166": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k166/illustration.png",
+      "sha256": "1fe4e148c68e97aa38b302347669e24adfaea4937884193be250b2bc4933fa32",
+      "last_modified": "2026-12-21T18:17:49+00:00"
+    },
+    "k167": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k167/illustration.png",
+      "sha256": "ba67738c28b874ffd892865740e76daede4ea4488a2c16583a563f3eecb24672",
+      "last_modified": "2026-12-21T18:17:49+00:00"
+    },
+    "k168": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k168/illustration.png",
+      "sha256": "72dfd0639c83dcdf88198b9586a1128b0542ca4dfefa71cf30edd0175e171f6c",
+      "last_modified": "2026-12-21T18:17:50+00:00"
+    },
+    "k169": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k169/illustration.png",
+      "sha256": "7f66a1d722f89310d9d0bd35c13594e61418a08ea0baa36cc2688294b410cd94",
+      "last_modified": "2026-12-21T18:17:51+00:00"
+    },
+    "k170": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k170/illustration.png",
+      "sha256": "2768b2861f1c474901b78083133f216c4613ee8948b60980b58a099b9bbab793",
+      "last_modified": "2026-12-21T18:17:52+00:00"
+    },
+    "k171": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k171/illustration.png",
+      "sha256": "a4fca298ec0cb5ca7fb43271c98299b08edcec41ea4802661cd3133daa64ba1b",
+      "last_modified": "2026-12-21T18:17:52+00:00"
+    },
+    "k172": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k172/illustration.png",
+      "sha256": "7d66a6fb1cb4f07c3efcfdf6f88cad42ff6cc592d6787db165bc64518765c246",
+      "last_modified": "2026-12-21T18:17:53+00:00"
+    },
+    "k173": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k173/illustration.png",
+      "sha256": "513f7163cfa89be8b85a14571930d2e4accff63b45e037c462b64473b4e57190",
+      "last_modified": "2026-12-21T18:17:54+00:00"
+    },
+    "k174": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k174/illustration.png",
+      "sha256": "ec9528cd4f39eb65fbcfc6f54899a421aa484e7d63c78e243c59b7260a577ceb",
+      "last_modified": "2026-12-21T18:17:55+00:00"
+    },
+    "k175": {
+      "label": "shard-07",
+      "job_id": "aijob-e00bdz4qrytrvy937f",
+      "shard_index": 7,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-07/cards/k175/illustration.png",
+      "sha256": "e410c8e5a8ce9b420fb9a36dd109adfe4801e8254aed05e342828bee4038fc63",
+      "last_modified": "2026-12-21T18:17:55+00:00"
+    },
+    "k176": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k176/illustration.png",
+      "sha256": "a4792185053466b4ebc70702b5b7981e3e34c64678467c7803e0bbfe38012c0e",
+      "last_modified": "2026-12-21T18:17:57+00:00"
+    },
+    "k177": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k177/illustration.png",
+      "sha256": "cae5f12c544337cec3d78c73a53ba0a94139d26e1ea2704a03afbc6de90c28ee",
+      "last_modified": "2026-12-21T18:17:57+00:00"
+    },
+    "k178": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k178/illustration.png",
+      "sha256": "3d35aeeae9aebf2da9657416cc5bd865462a6f541fec64a46e86d8f1d9e3ef07",
+      "last_modified": "2026-12-21T18:17:58+00:00"
+    },
+    "k179": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k179/illustration.png",
+      "sha256": "faacf37f78707e5917fac5d3f08c16d58d76505bf0a1fe090dca1378cb1b38b8",
+      "last_modified": "2026-12-21T18:17:59+00:00"
+    },
+    "k180": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k180/illustration.png",
+      "sha256": "f9d1bac71c15d3223a9f6a603467860aa263f5d20b704bc190bbe872ccbbcd87",
+      "last_modified": "2026-12-21T18:18:00+00:00"
+    },
+    "k181": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k181/illustration.png",
+      "sha256": "46c3999894fb67a712df9ea6c18f20721a7f89e4730b1dd0dec941a71f043a7c",
+      "last_modified": "2026-12-21T18:18:00+00:00"
+    },
+    "k182": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k182/illustration.png",
+      "sha256": "7593d9ce5896fb11f8fb10b997faad838331dc458cd0a557ebf6d97c7e9f1b6b",
+      "last_modified": "2026-12-21T18:18:01+00:00"
+    },
+    "k183": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k183/illustration.png",
+      "sha256": "af50942f876049f1fa8268af9945d536b7e755d26455a4feaeec52dd4ea54fc0",
+      "last_modified": "2026-12-21T18:18:02+00:00"
+    },
+    "k184": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k184/illustration.png",
+      "sha256": "2055ee2eadd6c95e3001968e72fbd51fc33ac5142eaa34ad5547b77dba5fbee6",
+      "last_modified": "2026-12-21T18:18:03+00:00"
+    },
+    "k185": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k185/illustration.png",
+      "sha256": "0e6ce2d0cf9c46ff2e319c5d4d73e0839f072ab4d3339402eedba9a48eaa4616",
+      "last_modified": "2026-12-21T18:18:04+00:00"
+    },
+    "k186": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k186/illustration.png",
+      "sha256": "f4ebb87ed16803a45fcd0723c19655b23821dc8df3639259ac1d142b4db6cbd1",
+      "last_modified": "2026-12-21T18:18:04+00:00"
+    },
+    "k187": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k187/illustration.png",
+      "sha256": "5c0030fa31c0a0f6aa1f60d2ee258bd07d582f0c8ab3e721abc96e48976820b9",
+      "last_modified": "2026-12-21T18:18:05+00:00"
+    },
+    "k188": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k188/illustration.png",
+      "sha256": "7b9781881acdc246cfcfc670d5bb112faeb8aab33ad812d74414ed65227f91be",
+      "last_modified": "2026-12-21T18:18:06+00:00"
+    },
+    "k189": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k189/illustration.png",
+      "sha256": "cbd9024adf094a76b7dcfc4efd8d4b14c752daa53e1c7156f20625ca0004e30e",
+      "last_modified": "2026-12-21T18:18:07+00:00"
+    },
+    "k190": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k190/illustration.png",
+      "sha256": "8daabb2b3985610ced9b1c4c4250621b8856ef359723fd3b0e6f36fda3a78e95",
+      "last_modified": "2026-12-21T18:18:07+00:00"
+    },
+    "k191": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k191/illustration.png",
+      "sha256": "594e280c44dee4f4fb72cb2b6e5fd407ea7557dc2ff0afe9608c660a522bb454",
+      "last_modified": "2026-12-21T18:18:08+00:00"
+    },
+    "k192": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k192/illustration.png",
+      "sha256": "3d495d000d1789d1439255c65f07704085237caff09a533badbc9f91582d4a3f",
+      "last_modified": "2026-12-21T18:18:09+00:00"
+    },
+    "k193": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k193/illustration.png",
+      "sha256": "68288410f63cc9e2729d0288f0851b4cd6574771f142a736982c6a500469eb53",
+      "last_modified": "2026-12-21T18:18:10+00:00"
+    },
+    "k194": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k194/illustration.png",
+      "sha256": "09e55d6d09dc5bc9638dc2e5123328e1eca95347df04e66ddc8e7e042205442c",
+      "last_modified": "2026-12-21T18:18:10+00:00"
+    },
+    "k195": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k195/illustration.png",
+      "sha256": "9e234a5cd7e802c7fd820248f2cdc3e795894c61f514d878a34f5aa333339891",
+      "last_modified": "2026-12-21T18:18:11+00:00"
+    },
+    "k196": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k196/illustration.png",
+      "sha256": "5f99b252589f10781b39858634c962dee39f78e17a3732ed38c02be44eda8a27",
+      "last_modified": "2026-12-21T18:18:12+00:00"
+    },
+    "k197": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k197/illustration.png",
+      "sha256": "3f5511152c3a6ff0fa62a56bc13f648e3977521f4e6307b87e6662d95a580ec6",
+      "last_modified": "2026-12-21T18:18:13+00:00"
+    },
+    "k198": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k198/illustration.png",
+      "sha256": "1bf3835f0a62ce186f28afde913101daf28d9f9c7dd959818bbedf71d4dc353f",
+      "last_modified": "2026-12-21T18:18:13+00:00"
+    },
+    "k199": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k199/illustration.png",
+      "sha256": "bf8a5eaecbaa0e43fddb5e35e14149a68477b6f6bdb2b2d54c30dc52487a74d3",
+      "last_modified": "2026-12-21T18:18:14+00:00"
+    },
+    "k200": {
+      "label": "shard-08",
+      "job_id": "aijob-e00yq7pkyara5jbg60",
+      "shard_index": 8,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-08/cards/k200/illustration.png",
+      "sha256": "8a7747a83779cb433d3fa49e399b2314fc52c8b5dda55064f5c7b08c1a9ba5a8",
+      "last_modified": "2026-12-21T18:18:15+00:00"
+    },
+    "k06": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k06/illustration.png",
+      "sha256": "e67dd54520a981ddcc5cb390248dbe0ceb3a87f48a53103e6d981fdf86cc1fae",
+      "last_modified": "2026-12-21T18:28:13+00:00"
+    },
+    "k07": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k07/illustration.png",
+      "sha256": "1eec0acba289aa7ff9f245a95802dab781049b4444cde305805f5472ef7d66f8",
+      "last_modified": "2026-12-21T18:28:13+00:00"
+    },
+    "k08": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k08/illustration.png",
+      "sha256": "36619b8ae802506528a58ba7abaae15d6328c84aa61c5f95415748ac05239157",
+      "last_modified": "2026-12-21T18:28:14+00:00"
+    },
+    "k09": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k09/illustration.png",
+      "sha256": "3d35aeeae9aebf2da9657416cc5bd865462a6f541fec64a46e86d8f1d9e3ef07",
+      "last_modified": "2026-12-21T18:28:15+00:00"
+    },
+    "k10": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k10/illustration.png",
+      "sha256": "e4c9bc2c2f86a34b1d6a7561ba733bf556e0d47f9f1d30f19c871497a7ee5068",
+      "last_modified": "2026-12-21T18:28:16+00:00"
+    },
+    "k11": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k11/illustration.png",
+      "sha256": "7542116d8d0aa4d30810c8be4a19020f758edec70b9df1594d894cff62afdd58",
+      "last_modified": "2026-12-21T18:28:16+00:00"
+    },
+    "k12": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k12/illustration.png",
+      "sha256": "30d6811f805e393fbeb57e89793bd8a20890e389300e7eae9a73778c23f3839b",
+      "last_modified": "2026-12-21T18:28:17+00:00"
+    },
+    "k13": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k13/illustration.png",
+      "sha256": "e0accc101b5d7b98e429ec317868efb561ddb47e904aaf7cf1828f6a195b8ef0",
+      "last_modified": "2026-12-21T18:28:18+00:00"
+    },
+    "k14": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k14/illustration.png",
+      "sha256": "7361b3901df0d01e424f0c0a92f871dbbe81517df15638f305ce527460c5a0cc",
+      "last_modified": "2026-12-21T18:28:19+00:00"
+    },
+    "k15": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k15/illustration.png",
+      "sha256": "8d8331eb4cff1bb580916ba5672e15a4976cbd8b300036dd92e70dfa5be81baa",
+      "last_modified": "2026-12-21T18:28:19+00:00"
+    },
+    "k16": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k16/illustration.png",
+      "sha256": "1fdb1291c477753a75cc4d2e75cc1f94871c5548d9d4b64dd4f911ccd8a3de99",
+      "last_modified": "2026-12-21T18:28:20+00:00"
+    },
+    "k17": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k17/illustration.png",
+      "sha256": "01bafb570973b78efee4a4738841d575aaf2c84d54dac46919f9041cba198cca",
+      "last_modified": "2026-12-21T18:28:21+00:00"
+    },
+    "k18": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k18/illustration.png",
+      "sha256": "5a152e72de741bd5c493dbc238713b6f6f95e470bc5c96b18e2e3104a9ccc3c3",
+      "last_modified": "2026-12-21T18:28:22+00:00"
+    },
+    "k19": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k19/illustration.png",
+      "sha256": "ebc8f5c61954473164b37119f1163b5e4b1ee7292cc698bc86b579f307d2af88",
+      "last_modified": "2026-12-21T18:28:23+00:00"
+    },
+    "k20": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k20/illustration.png",
+      "sha256": "b1d6834990f8ba4ded38628ae75b272e299e2ff9ce0983a06fe9795b7c2d58f0",
+      "last_modified": "2026-12-21T18:28:23+00:00"
+    },
+    "k21": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k21/illustration.png",
+      "sha256": "cf8cf57e021e0b1d2323af84f966741ff2785b14decd2446e54f3cb6c16eeca1",
+      "last_modified": "2026-12-21T18:28:24+00:00"
+    },
+    "k22": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k22/illustration.png",
+      "sha256": "e42584e006f5b2d41300004c9b4cf6c47e600df7688e5cb541132588922d3747",
+      "last_modified": "2026-12-21T18:28:25+00:00"
+    },
+    "k23": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k23/illustration.png",
+      "sha256": "7562e5afde1bbe3c423e099a5258af225dd6e094feaada9cd6a4c6cf204dea01",
+      "last_modified": "2026-12-21T18:28:26+00:00"
+    },
+    "k24": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k24/illustration.png",
+      "sha256": "2c3aec831c5da0fc4bbeb185a20231b43aec3b4a7a4b070422bed208ee97380b",
+      "last_modified": "2026-12-21T18:28:27+00:00"
+    },
+    "k25": {
+      "label": "shard-01-resume",
+      "job_id": "aijob-e00enmaq4pmtwe6d8p",
+      "shard_index": 1,
+      "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01-resume/cards/k25/illustration.png",
+      "sha256": "3fa49bf585d01553ba8d11c665a94737de1d33af786ea6544f6977d75e5217ec",
+      "last_modified": "2026-12-21T18:28:28+00:00"
+    }
+  },
+  "run_ended_at": "2026-12-21T18:36:45.610540+00:00",
+  "actual_wall_min": 26.55,
+  "judge_stats": {
+    "reviewed_illustrations": 200,
+    "accepted_illustrations": 0,
+    "pass_rate": 0.0,
+    "verdicts": {
+      "RETRY": 200
+    },
+    "tokens_in": 88023,
+    "tokens_out": 30444,
+    "judge_usd": 0.017936
+  },
+  "total_cost_usd": 0.9045,
+  "outcome": "acceptance_rate_below_minimum"
+}

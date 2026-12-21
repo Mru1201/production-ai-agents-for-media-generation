@@ -1,0 +1,27 @@
+{
+  "k01": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k01/illustration.png",
+    "sha256": "0d9b435063485c6170f45245753d280dfefc9c25a0ae06529d86f719824a00c3",
+    "last_modified": "2026-12-21T18:16:43+00:00"
+  },
+  "k02": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k02/illustration.png",
+    "sha256": "0c530c641f83b5ddd99a3b99576ebc90d588f6c5bcf33ccff47fefbcc94cb936",
+    "last_modified": "2026-12-21T18:16:43+00:00"
+  },
+  "k03": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k03/illustration.png",
+    "sha256": "65abdf8ee5003f83d85d34221d9e10f910e9c01a1d96b8114f8056760a63d8c5",
+    "last_modified": "2026-12-21T18:16:44+00:00"
+  },
+  "k04": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k04/illustration.png",
+    "sha256": "55e0a32e03f55aa1a5953a887f72b5fe10ae24501716e0909eab81a4e207455a",
+    "last_modified": "2026-12-21T18:16:45+00:00"
+  },
+  "k05": {
+    "key": "runs/03-batch-media-generation-at-scale/hw3-christmas-200/shard-01/cards/k05/illustration.png",
+    "sha256": "c85bf73b73c5baa7aeb50cf055898239ea94b7446c302da156956abc2bca0bfd",
+    "last_modified": "2026-12-21T18:16:46+00:00"
+  }
+}
