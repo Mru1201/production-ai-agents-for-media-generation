@@ -20,6 +20,11 @@ jobs:
         run: |
           set -euo pipefail
 
+          if [[ -z "${WEBHOOK_URL:-}" || -z "${WEBHOOK_SECRET:-}" ]]; then
+            echo "Course-platform webhook skipped: webhook credentials are not configured."
+            exit 0
+          fi
+
           : "${WEBHOOK_URL:?COURSE_REPOSITORY_WEBHOOK_URL is not configured}"
           : "${WEBHOOK_SECRET:?COURSE_REPOSITORY_WEBHOOK_SECRET is not configured}"
           : "${GITHUB_EVENT_PATH:?GitHub event payload is unavailable}"
